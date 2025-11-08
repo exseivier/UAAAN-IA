@@ -1,2 +1,2 @@
 # UAAAN-IA
-IA algorithms implementation in Python modules for genomics and transcriptomics applications
+AI algorithms implementation in Python modules for genomics and transcriptomics applications
